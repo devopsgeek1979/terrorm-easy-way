@@ -14,6 +14,7 @@ The reference vCenter used in the examples is `192.168.1.10`.
 
 - `terraform/`: provider config, reusable variables, and machine definitions
 - `docs/`: architecture, deployment steps, ISO installation guide, security baseline, and runbooks
+- `screenshots/`: beginner-friendly visual walkthrough artifacts for the repo and workflows
 - `observability/`: optional example monitoring assets for guest VMs
 
 ## What Changed
@@ -43,6 +44,12 @@ At minimum, set:
 
 ## Quick Start
 
+If you are new to Terraform, open `docs/beginner-walkthrough.md` first and use the visual aids below while you follow the steps.
+
+![Repository overview](screenshots/01-repository-overview.svg)
+
+![Terraform workflow](screenshots/02-terraform-workflow.svg)
+
 1. Copy the example variable files.
 2. Fill in vCenter credentials and machine definitions.
 3. Initialize Terraform.
@@ -62,6 +69,8 @@ terraform output
 
 ## ISO-Based Installation
 
+![ISO installation flow](screenshots/03-iso-install-flow.svg)
+
 The ISO workflow supports attaching:
 
 - an operating system installer ISO through `os_iso_path`
@@ -77,6 +86,7 @@ See `docs/iso-installation-guide.md` for the full step-by-step process.
 
 ## Documentation
 
+- `docs/beginner-walkthrough.md`
 - `docs/deployment-guide.md`
 - `docs/iso-installation-guide.md`
 - `docs/vm-lifecycle-automation.md`

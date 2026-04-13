@@ -1,5 +1,9 @@
 # Deployment Guide
 
+![First run checklist](../screenshots/04-first-run-checklist.svg)
+
+For a gentler introduction to the repository layout and command flow, start with `docs/beginner-walkthrough.md`.
+
 ## Prerequisites
 
 - Terraform `>= 1.6`

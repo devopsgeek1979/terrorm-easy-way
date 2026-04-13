@@ -1,5 +1,7 @@
 # ISO Installation Guide
 
+![ISO installation flow](../screenshots/03-iso-install-flow.svg)
+
 This guide shows how to provision a VM from ISO with Terraform and optionally make the installation unattended by attaching a second answer-file ISO.
 
 ## Supported Pattern

@@ -1,0 +1,27 @@
+<svg width="1400" height="860" viewBox="0 0 1400 860" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="860" fill="#0b1120"/>
+  <text x="70" y="90" fill="#f8fafc" font-size="34" font-family="Arial, Helvetica, sans-serif" font-weight="700">First run checklist for a Terraform beginner</text>
+  <text x="70" y="130" fill="#94a3b8" font-size="20" font-family="Arial, Helvetica, sans-serif">Use this as a pre-flight checklist before running your first plan.</text>
+
+  <rect x="90" y="190" width="1220" height="570" rx="24" fill="#111827" stroke="#334155" stroke-width="2"/>
+
+  <circle cx="150" cy="270" r="24" fill="#22c55e"/>
+  <text x="142" y="278" fill="#052e16" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700">1</text>
+  <text x="200" y="278" fill="#e5e7eb" font-size="26" font-family="Arial, Helvetica, sans-serif">Can you reach vCenter at the right hostname or IP?</text>
+
+  <circle cx="150" cy="360" r="24" fill="#22c55e"/>
+  <text x="142" y="368" fill="#052e16" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700">2</text>
+  <text x="200" y="368" fill="#e5e7eb" font-size="26" font-family="Arial, Helvetica, sans-serif">Did you copy both example variable files before editing?</text>
+
+  <circle cx="150" cy="450" r="24" fill="#22c55e"/>
+  <text x="142" y="458" fill="#052e16" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700">3</text>
+  <text x="200" y="458" fill="#e5e7eb" font-size="26" font-family="Arial, Helvetica, sans-serif">Did you choose one deployment type: template, OVA, ISO, or imported VM?</text>
+
+  <circle cx="150" cy="540" r="24" fill="#22c55e"/>
+  <text x="142" y="548" fill="#052e16" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700">4</text>
+  <text x="200" y="548" fill="#e5e7eb" font-size="26" font-family="Arial, Helvetica, sans-serif">If using ISO, is the datastore path correct and optional seed media uploaded?</text>
+
+  <circle cx="150" cy="630" r="24" fill="#22c55e"/>
+  <text x="142" y="638" fill="#052e16" font-size="22" font-family="Arial, Helvetica, sans-serif" font-weight="700">5</text>
+  <text x="200" y="638" fill="#e5e7eb" font-size="26" font-family="Arial, Helvetica, sans-serif">Did you review the output of `terraform plan` before `terraform apply`?</text>
+</svg>
