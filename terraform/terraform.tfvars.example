@@ -1,0 +1,16 @@
+vsphere_server   = "192.168.1.10"
+vsphere_user     = "administrator@vsphere.local"
+vsphere_password = "CHANGE_ME"
+
+allow_unverified_ssl = true
+
+datacenter = "DC1"
+cluster    = "Cluster01"
+datastore  = "Datastore01"
+
+vm_folder             = "Terraform-Managed"
+vm_domain             = "example.internal"
+dns_servers           = ["192.168.1.53", "1.1.1.1"]
+network_adapter_type  = "vmxnet3"
+
+# Define actual machines in `vm-lifecycle.auto.tfvars`.

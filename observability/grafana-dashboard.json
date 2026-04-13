@@ -1,0 +1,8 @@
+
+{
+  "title": "vSphere Guest Monitoring",
+  "panels": [
+    {"type": "graph", "title": "CPU Usage"},
+    {"type": "graph", "title": "Provisioned VM Reachability"}
+  ]
+}
